@@ -1,0 +1,8 @@
+{
+  "/_global-error/page": "/_global-error",
+  "/_not-found/page": "/_not-found",
+  "/api/archive/route": "/api/archive",
+  "/api/solver/route": "/api/solver",
+  "/api/today/route": "/api/today",
+  "/page": "/"
+}
