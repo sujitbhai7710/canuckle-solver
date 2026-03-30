@@ -1,0 +1,1 @@
+{"rustc":5391851738765093524,"features":"","declared_features":"","target":0,"profile":0,"path":0,"deps":[[17077655673503045545,"build_script_build",false,2796722004941481416]],"local":[{"RerunIfChanged":{"output":"wasm32-unknown-unknown/release/build/canuckle-solver-wasm-7223744a6479d725/output","paths":["../canuckle_words.txt"]}}],"rustflags":[],"config":0,"compile_kind":0}
