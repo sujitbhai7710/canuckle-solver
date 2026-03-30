@@ -1,34 +1,45 @@
-# dependencies (bun install)
-node_modules
+# Dependencies
+node_modules/
 
-# output
-out
-dist
-*.tgz
+# Build
+.next/
+out/
 
-# code coverage
-coverage
-*.lcov
-
-# logs
-logs
-_.log
-report.[0-9]_.[0-9]_.[0-9]_.[0-9]_.json
-
-# dotenv environment variable files
+# Environment
 .env
-.env.development.local
-.env.test.local
-.env.production.local
 .env.local
+.env*.local
 
-# caches
-.eslintcache
-.cache
-*.tsbuildinfo
+# IDE
+.vscode/
+.idea/
 
-# IntelliJ based IDEs
-.idea
+# Logs
+*.log
+npm-debug.log*
 
-# Finder (MacOS) folder config
+# OS
 .DS_Store
+Thumbs.db
+
+# Temp
+*.tmp
+*.temp
+
+# Skills folder
+skills/
+
+# Upload folder
+upload/
+
+# Rust build artifacts (keep only the final wasm)
+canuckle-solver-wasm/target/
+
+# Analysis files
+canuckle-analysis.json
+puzzlesbay.json
+recap.json
+main.json
+canuckle-page.html
+canuckle_words.txt
+analyze-canuckle.js

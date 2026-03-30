@@ -1,2 +1,0 @@
-cargo:rerun-if-changed=../canuckle_words.txt
-cargo:warning=Embedded 1400 words in WASM binary
